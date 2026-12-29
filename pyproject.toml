@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-grtectools"
+version = "0.1.0"
+description = "GRTec nodes for ComfyUI: automatic mosaic, LM Studio LLM prompt generation, and sequential prompts"
+license = { text = "AGPL-3.0-or-later" }
+dependencies = ["ultralytics"]
+
+[project.urls]
+Repository = "https://github.com/GRTecTools/ComfyUI-GRTecTools"
+
+[tool.comfy]
+PublisherId = "grtec-tools"
+DisplayName = "GRTecTools"
