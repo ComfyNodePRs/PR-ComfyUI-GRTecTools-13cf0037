@@ -30,7 +30,7 @@ Install via ComfyUI Manager, or clone into `custom_nodes`:
 
 ```
 cd ComfyUI/custom_nodes
-git clone https://github.com/GRTecTools/ComfyUI-GRTec-Mosaic
+git clone https://github.com/GRTecTools/ComfyUI-GRTecTools
 ```
 
 ## Detection models (not included)
@@ -54,7 +54,7 @@ fixed 24-image test sets:
 
 Download both, and put them in `ComfyUI/models/ultralytics/`.
 
-### Photoreal
+### 3D (photoreal)
 
 - `640m.pt` (NudeNet, AGPL-3.0)
 - `model_name_1`: `640m.pt`, `model_name_2`: `None`
@@ -63,7 +63,7 @@ Download both, and put them in `ComfyUI/models/ultralytics/`.
   `mosaic_strength`: `manual`, `pixel_size`: `10`, `coverage`: `0`
 - Result: 0 false positives, 1 insufficient, 1 leak / 24
 
-### Anime
+### 2D (anime)
 
 - `640m.pt` (NudeNet, AGPL-3.0) + `model.pt` (deepghs anime_censor_detection, MIT)
 - `model_name_1`: `640m.pt`, `model_name_2`: `model.pt`
@@ -111,6 +111,25 @@ AGPL-3.0-or-later (this node only; detection models keep their
 own licences)
 
 ## Changelog
+
+### 0.1.2 (2026-12-30)
+
+- Fixed the Installation clone URL to point to this repository
+  (it previously pointed to the old mosaic-only repository)
+
+### 0.1.1 (2026-12-30)
+
+- Mosaic node display names are now Genital Mosaic 2D / 3D
+
+### 0.1.0 (2026-12-30)
+
+- First release as the unified GRTecTools pack: Genital Mosaic 2D / 3D,
+  LM Studio LLM Prompt 2D / 3D, and Sequential Prompt in one pack.
+  This replaces the separate GRTec Mosaic and LM Studio LLM Prompt packs;
+  install this pack instead of those.
+
+The entries below are the pre-unification history of the mosaic nodes
+(formerly the GRTec Mosaic pack, versions 0.1.0–0.2.4).
 
 ### 0.2.4 (2026-12-29)
 
