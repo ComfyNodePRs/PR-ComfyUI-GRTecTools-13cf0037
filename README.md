@@ -2,7 +2,7 @@
 
 GRTec nodes for ComfyUI.
 
-- **Genital Mosaic Anime / Photoreal** — automatic mosaic with any YOLO model
+- **Genital Mosaic 2D / 3D** — automatic mosaic with any YOLO model
 - **LM Studio LLM Prompt 2D / 3D** — Krea 2 prompts from a short instruction via local LM Studio
 - **Sequential Prompt** — output prompts one line at a time
 
@@ -21,8 +21,8 @@ output are still caught without slowing down every image.
 Two nodes are included, with defaults tuned for genital mosaic
 in each style:
 
-- **Genital Mosaic Anime**
-- **Genital Mosaic Photoreal**
+- **Genital Mosaic 2D**
+- **Genital Mosaic 3D**
 
 ## Installation
 
